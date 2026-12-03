@@ -1,0 +1,10 @@
+.env
+env
+audios/
+audios_propios/
+videos/
+videos_propios/
+resultados/
+*.docx
+__pycache__/
+.ipynb_checkpoints/
